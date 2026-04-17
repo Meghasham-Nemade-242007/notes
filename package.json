@@ -1,0 +1,13 @@
+{
+  "name": "notes-application",
+  "version": "1.0.0",
+  "description": "MERN Stack Notes Application (monorepo root)",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=frontend"
+  }
+}
